@@ -1,0 +1,6 @@
+{
+  "name": "DocuForge | Automação e Geração de Documentos",
+  "description": "Sistema de automação para criação, padronização e exportação em PDF de documentos a partir de modelos predefinidos integrados ao banco de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
